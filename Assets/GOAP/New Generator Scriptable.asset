@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0857b2a53377458ebec6c4b1179e3c5a, type: 3}
+  m_Name: New Generator Scriptable
+  m_EditorClassIdentifier: 
+  nameSpace: GoapGettingStarted
+  scripts:
+    goals:
+    - <Name>k__BackingField: IdleGoal
+      fullName: GoapGettingStarted.IdleGoal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP/Goals/IdleGoal.cs
+      <Id>k__BackingField: Idle-26d74532-017e-416e-8416-6dea45f9ace5
+    actions:
+    - <Name>k__BackingField: IdleAction
+      fullName: GoapGettingStarted.IdleAction, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP/Actions/IdleAction.cs
+      <Id>k__BackingField: Idle-b4e4e2a2-d015-418a-b2b9-cdf1f238858f
+    worldSensors: []
+    worldKeys:
+    - <Name>k__BackingField: IsIdle
+      fullName: GoapGettingStarted.IsIdle, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+        PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP/WorldKeys/IsIdle.cs
+      <Id>k__BackingField: IsIdle-9af894e1-d942-4097-86c3-b87a7c582abf
+    targetSensors:
+    - <Name>k__BackingField: IdleTargetSensor
+      fullName: GoapGettingStarted.Sensors.IdleTargetSensor, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP/Sensors/IdleTargetSensor.cs
+      <Id>k__BackingField: IdleTargetSensor-c34e9575-d171-4044-9b83-a91a1c32e214
+    targetKeys:
+    - <Name>k__BackingField: IdleTarget
+      fullName: GoapGettingStarted.IdleTarget, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP/TargetKeys/IdleTarget.cs
+      <Id>k__BackingField: IdleTarget-1df93160-9afd-4590-afc7-050d4ab6774a
+    multiSensors: []
